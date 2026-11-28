@@ -1,0 +1,17 @@
+# Ada compilation artifacts
+*.o
+*.ali
+*.exe
+
+# Native executables
+/hello
+/experiment
+/eigenpair
+
+# Build directories
+obj/
+bin/
+
+# Temporary editor files
+*.swp
+*~
